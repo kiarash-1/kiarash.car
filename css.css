@@ -1,0 +1,262 @@
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Inter
+        }
+
+        body {
+            background: #f5f6fa;
+            color: #222
+        }
+
+        .container {
+            width: 92%;
+            max-width: 1200px;
+            margin: auto
+        }
+
+        /* NAVBAR */
+        header {
+            background: #fff;
+            border-bottom: 1px solid #eee
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 70px
+        }
+
+        .nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px
+        }
+
+        .nav a {
+            text-decoration: none;
+            color: #333;
+            font-size: 14px
+        }
+
+        .nav .btn {
+            background: #1e90ff;
+            color: #fff;
+            padding: 8px 18px;
+            border-radius: 6px
+        }
+
+        /* HERO */
+        .hero {
+            height: 420px;
+            background:
+                linear-gradient(rgba(0, 0, 0, .6), rgba(0, 0, 0, .6)),
+                url("dojha.jpg") center/cover;
+            display: flex;
+            align-items: left;
+            text-align: left;
+            color: #fff;
+        }
+
+        .hero h1 {
+
+            font-size: 38px;
+            font-weight: 600
+        }
+
+        .hero p {
+            text-align: left;
+            margin: 12px 0 20px;
+            font-size: 15px
+        }
+
+        .hero .btn {
+            padding: 5px;
+            border-radius: 20px;
+            background: #e63946;
+        }
+
+        /* FEATURES */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin: 60px auto
+        }
+
+        .feature {
+            background: #fff;
+            border-radius: 14px;
+            overflow: hidden
+        }
+
+        .feature img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover
+        }
+
+        .feature div {
+            padding: 15px
+        }
+
+        .feature h4 {
+            font-size: 15px;
+            margin-bottom: 6px
+        }
+
+        /* OUR CARS */
+        .section-title {
+            text-align: center;
+            margin: 60px 0 30px
+        }
+
+        .cars {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px
+        }
+
+        .car {
+            background: #fff;
+            border-radius: 14px;
+            padding: 15px;
+            text-align: center
+        }
+
+        .car img {
+            border-radius: 24px;
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 10px
+        }
+
+        .car h4 {
+            margin: 12px 0;
+            font-size: 14px
+        }
+
+        .car button {
+            background: #1e90ff;
+            border: none;
+            color: #fff;
+            padding: 8px 14px;
+            border-radius: 6px;
+            cursor: pointer
+        }
+
+        /* REVOLUTION */
+        .revolution {
+            margin: 80px 0
+        }
+
+        .rev-grid {
+
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px
+        }
+
+        .rev img {
+            margin: 40px 40px;
+            padding: 5px;
+            width: 100%;
+            border-radius: 24px
+        }
+
+        .rev h4 {
+            text-align: center;
+            margin: 10px 0
+        }
+
+        /* FEEDBACK */
+        .feedback {
+            background: #fff;
+            padding: 60px 0
+        }
+
+        .feed-grid {
+            text-align: center;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px
+        }
+
+        .feed-grid p {
+            font-size: 22px;
+            text-align: center;
+        }
+
+        .feed {
+            background: #f5f6fa;
+            padding: 20px;
+            border-radius: 10px;
+            font-size: 14px
+        }
+
+        /* GALLERY */
+        .gallery {
+            margin: 10px;
+            padding: 5px;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 5px;
+            margin: 40px 40px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 1px
+        }
+
+        /* FOOTER */
+        footer {
+            background: #111;
+            color: #bbb;
+            padding: 50px 0;
+        }
+
+        footer .grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px
+        }
+
+        footer h4 {
+            color: #fff;
+            margin-bottom: 10px
+        }
+
+        footer a {
+            color: #bbb;
+            text-decoration: none;
+            display: block;
+            margin: 6px 0
+        }
+
+        .line {
+            text-align: center;
+            line-height: 8px;
+            margin: 20px 0 0;
+        }
+
+        .line-2 {
+            display: grid;
+            place-items: center;
+            width: 100px;
+            height: 2px;
+            background: red;
+            display: inline-block;
+        }
+
+        p {
+            margin: 20px;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+        }
